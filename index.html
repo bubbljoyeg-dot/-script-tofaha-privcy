@@ -1,74 +1,314 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - [App Name]</title>
+    <title>SpinBetter Assistant v1.0.5 • Privacy Policy & FAQ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+        
+        :root {
+            --glass: rgba(15, 23, 42, 0.92);
+        }
+        
         body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-            background-color: #f4f4f4;
+            font-family: 'Inter', system_ui, sans-serif;
         }
-        .container {
-            background-color: #fff;
-            padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        
+        .title-font {
+            font-family: 'Space Grotesk', sans-serif;
         }
-        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
-        h2 { color: #2980b9; margin-top: 25px; }
-        p { margin-bottom: 15px; }
-        .footer { margin-top: 30px; font-size: 0.9em; color: #7f8c8d; text-align: center; }
+        
+        .glass {
+            background: var(--glass);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+        
+        .glow {
+            box-shadow: 0 0 30px rgba(59, 130, 246, 0.35),
+                        0 0 60px rgba(165, 243, 252, 0.15);
+        }
+        
+        .section-header::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            right: 0;
+            width: 64px;
+            height: 3px;
+            background: linear-gradient(to right, #3b82f6, #67e8f9);
+            border-radius: 9999px;
+        }
+        
+        .faq-item {
+            transition: all 0.4s cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+        
+        .hero-bg {
+            background: radial-gradient(circle at center, rgba(59, 130, 246, 0.08) 0%, transparent 70%);
+        }
     </style>
 </head>
-<body>
+<body class="bg-zinc-950 text-white overflow-x-hidden">
+    <!-- HEADER -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass border-b border-white/10">
+        <div class="max-w-5xl mx-auto px-8 py-6 flex items-center justify-between">
+            <div class="flex items-center gap-x-4">
+                <div class="w-11 h-11 bg-gradient-to-br from-blue-500 to-cyan-400 rounded-3xl flex items-center justify-center shadow-xl">
+                    <i data-lucide="brain-circuit" class="w-7 h-7 text-white"></i>
+                </div>
+                <div>
+                    <h1 class="title-font text-3xl font-semibold tracking-tighter">SpinBetter Assistant</h1>
+                    <div class="flex items-center gap-x-2 text-emerald-400 text-sm font-medium">
+                        <i data-lucide="shield-check" class="w-4 h-4"></i>
+                        <span>Verified Analytical Tool • Build v1.0.5</span>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-x-9 text-sm font-medium">
+                <a href="#intro" class="hover:text-blue-400 transition">Introduction</a>
+                <a href="#privacy" class="hover:text-blue-400 transition">Privacy</a>
+                <a href="#activation" class="hover:text-blue-400 transition">Activation</a>
+                <a href="#faq" class="hover:text-blue-400 transition">FAQ</a>
+                <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+            </nav>
+        </div>
+    </header>
 
-<div class="container">
-    <h1>Privacy Policy</h1>
-    <p>Last Updated: March 16, 2026</p>
+    <main class="pt-28 pb-20 max-w-5xl mx-auto px-8">
+        
+        <!-- HERO -->
+        <div class="glass rounded-3xl p-14 hero-bg text-center mb-16 glow">
+            <div class="inline-flex items-center px-6 py-2 bg-white/10 rounded-full text-xs tracking-widest font-medium mb-6">
+                <i data-lucide="activity" class="w-4 h-4 mr-2"></i>
+                MATHEMATICAL PROBABILITY ENGINE
+            </div>
+            <h2 class="title-font text-6xl font-semibold tracking-tighter leading-none mb-4">
+                SpinBetter Assistant<br><span class="bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">v1.0.5</span>
+            </h2>
+            <p class="max-w-xl mx-auto text-xl text-zinc-400">
+                A professional-grade statistical analysis tool that delivers data-driven insights through advanced probability algorithms — without any modification to third-party platforms.
+            </p>
+        </div>
 
-    <p>At <strong>[App Name]</strong>, accessible from our application, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by our app and how we use it.</p>
+        <!-- INTRODUCTION -->
+        <section id="intro" class="glass rounded-3xl p-12 mb-10">
+            <div class="flex items-center gap-x-5 mb-8">
+                <i data-lucide="target" class="w-10 h-10 text-blue-400"></i>
+                <h3 class="text-4xl font-semibold tracking-tight">Introduction</h3>
+            </div>
+            <div class="text-lg text-zinc-300 leading-relaxed max-w-3xl">
+                <p class="mb-6">
+                    SpinBetter Assistant v1.0.5 is a sophisticated <strong>Mathematical Probability &amp; Statistical Analysis Tool</strong>. 
+                    It uses advanced algorithms to provide accurate, data-driven estimations and visual insights for game patterns.
+                </p>
+                <p>
+                    The application operates entirely as a local analysis utility. It does not modify, hack, inject, or interact with any third-party servers or game platforms in any way. All estimations are generated through pure mathematical modeling and historical pattern analysis.
+                </p>
+            </div>
+        </section>
 
-    <h2>1. Information We Collect</h2>
-    <p>We do not require users to register an account or provide sensitive personal information like your real name, address, or phone number. The app operates as a technical utility tool for game analysis.</p>
-    <ul>
-        <li><strong>Device Information:</strong> We may collect basic information about your device (Model, OS version) to ensure script compatibility.</li>
-        <li><strong>Log Files:</strong> We use standard log files to help diagnose technical issues and improve app performance.</li>
-    </ul>
+        <!-- PRIVACY -->
+        <section id="privacy" class="glass rounded-3xl p-12 mb-10">
+            <div class="flex items-center gap-x-5 mb-10">
+                <i data-lucide="shield" class="w-10 h-10 text-emerald-400"></i>
+                <h3 class="text-4xl font-semibold tracking-tight">Privacy &amp; Data Policy</h3>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <div class="flex gap-6">
+                        <div class="flex-shrink-0 w-12 h-12 glass rounded-2xl flex items-center justify-center">
+                            <i data-lucide="eye-off" class="w-7 h-7 text-cyan-400"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-xl mb-2">Zero Personal Data Collection</h4>
+                            <p class="text-zinc-400">
+                                We collect absolutely no personal information, account credentials, or gameplay history. Only anonymous, aggregated statistical metrics are used internally to improve model accuracy.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex gap-6">
+                        <div class="flex-shrink-0 w-12 h-12 glass rounded-2xl flex items-center justify-center">
+                            <i data-lucide="lock" class="w-7 h-7 text-cyan-400"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-xl mb-2">Industry-Leading Security</h4>
+                            <p class="text-zinc-400">
+                                All internal data is processed with enterprise-grade encryption. The tool fully complies with global privacy standards including GDPR, CCPA, and applicable data protection laws.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="glass border border-white/10 rounded-3xl p-9 text-sm leading-relaxed">
+                    <div class="uppercase tracking-widest text-xs text-zinc-500 mb-4">What We Never Store</div>
+                    <ul class="space-y-5 text-zinc-300">
+                        <li class="flex items-start gap-3"><i data-lucide="x" class="w-5 h-5 text-red-400 mt-1"></i> Login credentials or passwords</li>
+                        <li class="flex items-start gap-3"><i data-lucide="x" class="w-5 h-5 text-red-400 mt-1"></i> Any third-party account details</li>
+                        <li class="flex items-start gap-3"><i data-lucide="x" class="w-5 h-5 text-red-400 mt-1"></i> Individual gameplay sessions</li>
+                        <li class="flex items-start gap-3"><i data-lucide="x" class="w-5 h-5 text-red-400 mt-1"></i> Device identifiers beyond basic analytics</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-    <h2>2. How We Use Your Information</h2>
-    <p>The information we collect is used solely for:</p>
-    <ul>
-        <li>Providing and maintaining the technical service.</li>
-        <li>Optimizing the script performance for your specific device.</li>
-        <li>Sending technical notifications regarding script status.</li>
-    </ul>
+        <!-- ACTIVATION -->
+        <section id="activation" class="glass rounded-3xl p-12 mb-10">
+            <div class="flex items-center gap-x-5 mb-8">
+                <i data-lucide="link-2" class="w-10 h-10 text-orange-400"></i>
+                <h3 class="text-4xl font-semibold tracking-tight">Activation &amp; Synchronization</h3>
+            </div>
+            <div class="max-w-2xl text-lg text-zinc-300">
+                <p class="mb-8">
+                    To enable real-time probability model synchronization, users are required to register on SpinBetter using the official synchronization code <span class="font-bold text-white">w300</span>.
+                </p>
+                <div class="bg-zinc-900/70 border-l-4 border-blue-500 pl-8 py-7 rounded-2xl text-base">
+                    <strong class="block text-blue-400 mb-3">Important Legal Note</strong>
+                    This code simply links your local analysis engine to our secure cloud probability database. The application remains a pure statistical viewer and estimator — it never modifies any external servers or game logic.
+                </div>
+            </div>
+        </section>
 
-    <h2>3. Third-Party Privacy Policies</h2>
-    <p>Our app may display content from third-party platforms. We do not have control over the privacy policies of these third-party services. We advise you to consult their respective Privacy Policies for more detailed information.</p>
+        <!-- FAQ -->
+        <section id="faq" class="glass rounded-3xl p-12">
+            <div class="flex items-center gap-x-5 mb-12">
+                <i data-lucide="message-circle" class="w-10 h-10 text-violet-400"></i>
+                <h3 class="text-4xl font-semibold tracking-tight">Frequently Asked Questions</h3>
+            </div>
+            
+            <div id="faq-list" class="space-y-4"></div>
+        </section>
 
-    <h2>4. Security</h2>
-    <p>We value your trust. We do not upload your personal gaming data to any external servers; all script processes are handled locally on your device to ensure maximum privacy and security.</p>
+        <!-- CONTACT -->
+        <section id="contact" class="mt-20">
+            <div class="glass rounded-3xl p-12 md:flex items-center gap-16">
+                <div class="md:w-2/3">
+                    <h3 class="text-4xl font-semibold mb-4">Need Assistance?</h3>
+                    <p class="text-zinc-400 text-lg max-w-md">
+                        Our support team is available 24/7 to help you with any questions regarding the tool.
+                    </p>
+                    
+                    <div class="mt-10 flex flex-col sm:flex-row gap-6">
+                        <a href="mailto:support@ramydev.com" 
+                           class="group flex-1 glass hover:bg-white/10 transition-all rounded-3xl p-8 flex items-center gap-6">
+                            <div class="w-14 h-14 rounded-2xl bg-blue-500/10 flex items-center justify-center group-hover:scale-110 transition">
+                                <i data-lucide="mail" class="w-8 h-8 text-blue-400"></i>
+                            </div>
+                            <div>
+                                <div class="text-xl font-medium">support@ramydev.com</div>
+                                <div class="text-sm text-zinc-500">Email Support</div>
+                            </div>
+                        </a>
+                        
+                        <a href="https://t.me/spinbetterassistant" target="_blank"
+                           class="group flex-1 glass hover:bg-white/10 transition-all rounded-3xl p-8 flex items-center gap-6">
+                            <div class="w-14 h-14 rounded-2xl bg-cyan-500/10 flex items-center justify-center group-hover:scale-110 transition">
+                                <i data-lucide="send" class="w-8 h-8 text-cyan-400"></i>
+                            </div>
+                            <div>
+                                <div class="text-xl font-medium">@spinbetterassistant</div>
+                                <div class="text-sm text-zinc-500">Official Telegram</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hidden md:block text-right">
+                    <div class="title-font text-7xl font-bold bg-gradient-to-br from-blue-300 via-cyan-200 to-white bg-clip-text text-transparent">RamyDev</div>
+                    <div class="mt-2 text-zinc-500">© 2026 • All Rights Reserved</div>
+                </div>
+            </div>
+        </section>
+    </main>
 
-    <h2>5. Children's Information</h2>
-    <p>Our app is intended for users over the age of 18. We do not knowingly collect any Personal Identifiable Information from children under 13.</p>
+    <!-- FOOTER -->
+    <footer class="border-t border-white/10 py-10 text-center text-xs text-zinc-500">
+        <div class="max-w-5xl mx-auto px-8">
+            © 2026 RamyDev • SpinBetter Assistant v1.0.5<br>
+            <span class="block mt-2">Professional Statistical Analysis Tool • Not affiliated with any gaming platform</span>
+        </div>
+    </footer>
 
-    <h2>6. Consent</h2>
-    <p>By using our app, you hereby consent to our Privacy Policy and agree to its terms.</p>
+    <script>
+        lucide.createIcons();
 
-    <h2>7. Contact Us</h2>
-    <p>If you have questions about this Privacy Policy, please contact us at:<br>
-    <strong>Email: [Your Email Address]</strong></p>
+        const faqs = [
+            {
+                q: "Is SpinBetter Assistant a hack or cheat tool?",
+                a: "Absolutely not. It is a pure mathematical probability and statistical analysis utility. The app only provides visual estimations based on historical patterns — it never modifies game servers or outcomes."
+            },
+            {
+                q: "Why is the promo code w300 required?",
+                a: "The code w300 securely links your local device to our cloud-based probability models. This synchronization ensures the highest possible accuracy of real-time estimations without any interference with external systems."
+            },
+            {
+                q: "Is my data safe and private?",
+                a: "Yes. We follow strict zero-knowledge principles. No personal data, credentials, or individual gameplay information is ever collected or stored. All processing uses enterprise-grade encryption and full compliance with international privacy laws."
+            },
+            {
+                q: "Can I use the tool on multiple devices?",
+                a: "Yes. Once activated with code w300 on your SpinBetter account, you can link the same analysis engine across all your devices."
+            },
+            {
+                q: "Does the tool require constant internet connection?",
+                a: "Basic functionality works offline. For the most accurate and up-to-date probability models, a brief connection is recommended during initial activation and periodic updates."
+            }
+        ];
 
-    <div class="footer">
-        &copy; 2026 [App Name] - All Rights Reserved.
-    </div>
-</div>
+        function renderFAQ() {
+            const container = document.getElementById('faq-list');
+            let html = '';
+            
+            faqs.forEach((faq, i) => {
+                html += `
+                <div class="faq-item glass rounded-3xl overflow-hidden border border-white/10">
+                    <button onclick="toggleFaq(this)" 
+                            class="w-full flex justify-between items-center px-9 py-7 text-left hover:bg-white/5 transition-colors">
+                        <span class="font-medium text-xl">${faq.q}</span>
+                        <i data-lucide="chevron-down" class="w-6 h-6 transition-transform faq-icon"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-out px-9">
+                        <div class="pb-9 pt-2 text-zinc-300 text-[17px] leading-relaxed border-t border-white/10">
+                            ${faq.a}
+                        </div>
+                    </div>
+                </div>`;
+            });
+            container.innerHTML = html;
+            lucide.createIcons();
+        }
 
+        window.toggleFaq = function(btn) {
+            const content = btn.parentElement.querySelector('.faq-content');
+            const icon = btn.querySelector('.faq-icon');
+            const isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
+            
+            // Close all
+            document.querySelectorAll('.faq-content').forEach(c => c.style.maxHeight = '0px');
+            document.querySelectorAll('.faq-icon').forEach(i => i.style.transform = 'rotate(0deg)');
+            
+            if (!isOpen) {
+                content.style.maxHeight = content.scrollHeight + 'px';
+                icon.style.transform = 'rotate(180deg)';
+            }
+        };
+
+        window.onload = () => {
+            renderFAQ();
+            
+            // Subtle hover glow
+            document.querySelectorAll('.glass').forEach(card => {
+                card.addEventListener('mouseenter', () => card.classList.add('glow'));
+                card.addEventListener('mouseleave', () => card.classList.remove('glow'));
+            });
+        };
+    </script>
 </body>
 </html>
